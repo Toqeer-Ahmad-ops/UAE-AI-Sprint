@@ -393,9 +393,9 @@ flowchart LR
 
 - 📥 **Day 13 – Generic Approval Engine** – Reusable approval pattern for any business workflow: `business_id` + `request_type` + `idempotency_key` + `payload` + `status` in Supabase `generic_approval_queue`, Telegram human approval, duplicate protection before dispatch.
 
-- 🤖 **Day 14 – Multi-Agent Supervisor** – Supervisor routes work to Intake, Scoring, Finance RAG EN/AR, and Dispatch sub-agents. 【entity-HubSpot¦canonical_name=HubSpot】 contact/deal tools, Supabase pgvector Finance RAG, MCP read-only access, frozen 40-question eval: **Route 39/40, Passed 30/40**.
+- 🤖 **Day 14 – Multi-Agent Supervisor** – Supervisor routes work to Intake, Scoring, Finance RAG EN/AR, and Dispatch sub-agents. HubSpot contact/deal tools, Supabase pgvector Finance RAG, MCP read-only access, frozen 40-question eval: **Route 39/40, Passed 30/40**.
 
-- 🛡️ **Day 15 – Reliability Hardening** – Normalize Tool Error path for Supervisor, Finance RAG, and 【entity-HubSpot¦canonical_name=HubSpot】 failures, MCP auth/timeout proof, failure tests, regression checks, and clean frozen eval rerun after Arabic encoding defect was found and disclosed.
+- 🛡️ **Day 15 – Reliability Hardening** – Normalize Tool Error path for Supervisor, Finance RAG, and HubSpot failures, MCP auth/timeout proof, failure tests, regression checks, and clean frozen eval rerun after Arabic encoding defect was found and disclosed.
 
 ### 📊 Day 13-15 Evidence
 
@@ -421,7 +421,7 @@ flowchart LR
 
 # 📈 Current Learning Roadmap
 
-✅ Workflow Automation – n8n 2.43.5 + JavaScript functions + SAFE getJsons() + Always Output Data ON
+✅ Workflow Automation – n8n 3.7.4 Day 15 + JavaScript functions + SAFE getJsons() + Always Output Data ON + Normalize Tool Error + JavaScript functions + SAFE getJsons() + Always Output Data ON
 
 ✅ Vector Databases – Supabase pgvector 768d + Qdrant + HNSW indexing + finance_docs 7 chunks
 
@@ -445,11 +445,12 @@ flowchart LR
 
 ✅ AI Voice Agents – STT Groq Whisper (2.3s EN / 2.4s AR) + Voice → Text contract + Voice Reply Rename + Whapi Send Voice
 
-🚧 Multi-Agent Systems – Supervisor Lite DONE (single supervisor) + Sub-agents + Tool orchestration – Day 13 next
+✅ Multi-Agent Systems – Day 14 Supervisor + Intake, Scoring, Finance RAG EN/AR, Dispatch sub-agents + bounded routing + CRM contact/deal tools
 
-🚧 MCP Servers – Model Context Protocol + Tool servers + Claude integration
+✅ MCP Servers – Day 14 read-only MCP access + Day 15 auth rejection and timeout proof
 
-🚧 AI Evaluation – Day 12-16 Matrix started + RAGAS + Faithfulness + Latency metrics + Production monitoring – Day 12 rows 1-8: 6 Pass, 2 Not Run
+✅ AI Evaluation – Frozen 40-question eval: Day 14 Route 39/40 Passed 30/40, Day 15 clean rerun Route 38/40 Grounded 35/40 Faithfulness 31/40 Passed 31/40 Arabic 18/20
+✅ Reliability Hardening – Day 15 tool-error normalization + failure tests + regression checks + honest limitation logging
 
 ---
 
