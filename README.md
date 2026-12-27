@@ -73,6 +73,9 @@ The focus is on:
 | Day 10 | RE-LEAD-Engine – SLA Idempotency + Owner Alert + Grounded 91.4% | n8n 2.39.8 + HubSpot + SLA Cron + Voice Reply Rename + Whapi | ✅ Complete |
 | Day 11 | FREE Ops Digest Enterprise – No Proxycurl + Finance RAG + DailyOpsDigest | n8n 2.43.5 + Supabase pgvector 768d + Gemini 3.5 Flash Lite FREE + Gmail + ngrok | ✅ Complete |
 | Day 12 | Dubai Deal Desk – Supervisor Lite + Human Approval | n8n 2.43.5 + Supabase PostgreSQL + Telegram Bot + Idempotency Gate | ✅ Complete |
+| Day 13 | Dubai Deal Desk – Generic Approval Engine | n8n + Supabase PostgreSQL + Telegram + Generic Approval Queue + Idempotency | ✅ Complete |
+| Day 14 | Dubai Deal Desk – Multi-Agent Supervisor + Finance RAG EN/AR + MCP | n8n + Supabase pgvector + Gemini + HubSpot + MCP Read-Only + Eval 40Q Route 39/40 | ✅ Complete |
+| Day 15 | Dubai Deal Desk – Reliability Hardening + Clean Frozen Eval | n8n + Supabase + Gemini + HubSpot + MCP Auth/Timeout + Failure Tests + Clean Eval Route 38/40 Passed 31/40 | ✅ Complete |
 
 ---
 
