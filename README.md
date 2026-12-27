@@ -387,6 +387,36 @@ flowchart LR
 🔗 Repository:
 [https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-RE-Architecture-FREE-Ops-Digest](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Supervisor-Lite)
 
+## 🧠🏙 Day 13-15 – Dubai Deal Desk Evolution – Generic Approval → Multi-Agent Supervisor → Reliability Hardening – NEW
+
+**From approval queue to bounded multi-agent system with measured failure behavior:**
+
+- 📥 **Day 13 – Generic Approval Engine** – Reusable approval pattern for any business workflow: `business_id` + `request_type` + `idempotency_key` + `payload` + `status` in Supabase `generic_approval_queue`, Telegram human approval, duplicate protection before dispatch.
+
+- 🤖 **Day 14 – Multi-Agent Supervisor** – Supervisor routes work to Intake, Scoring, Finance RAG EN/AR, and Dispatch sub-agents. 【entity-HubSpot¦canonical_name=HubSpot】 contact/deal tools, Supabase pgvector Finance RAG, MCP read-only access, frozen 40-question eval: **Route 39/40, Passed 30/40**.
+
+- 🛡️ **Day 15 – Reliability Hardening** – Normalize Tool Error path for Supervisor, Finance RAG, and 【entity-HubSpot¦canonical_name=HubSpot】 failures, MCP auth/timeout proof, failure tests, regression checks, and clean frozen eval rerun after Arabic encoding defect was found and disclosed.
+
+### 📊 Day 13-15 Evidence
+
+| Day | Upgrade | Evidence |
+| --- | --- | --- |
+| Day 13 | Generic Approval Engine | Reusable approval queue + idempotency + Telegram human approval |
+| Day 14 | Multi-Agent Supervisor + Finance RAG EN/AR + MCP | Eval 40Q Route 39/40, Passed 30/40 |
+| Day 15 | Reliability Hardening + Clean Frozen Eval | Route 38/40, Grounded 35/40, Faithfulness 31/40, Passed 31/40, Arabic 18/20, English 13/20 |
+
+**Honest Day 15 read:** route accuracy dropped by 1 vs Day 14, passed improved by 1, Arabic stayed strong at 18/20. No fake PASS, limitations documented in repo.
+
+🔗 Day 13 Repository: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Generic-Approval
+
+🔗 Day 14-15 Repository: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor
+
+🏷️ Day 15 Release: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor/releases/tag/v15-reliability
+
+📄 Reliability Doc: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor/blob/main/docs/day15-reliability.md
+
+🧪 Failure Tests: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor/blob/main/docs/day15-failure-tests.md
+
 ---
 
 # 📈 Current Learning Roadmap
