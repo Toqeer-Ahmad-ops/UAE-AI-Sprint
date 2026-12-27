@@ -421,7 +421,7 @@ flowchart LR
 
 # 📈 Current Learning Roadmap
 
-✅ Workflow Automation – n8n 3.7.4 Day 15 + JavaScript functions + SAFE getJsons() + Always Output Data ON + Normalize Tool Error + JavaScript functions + SAFE getJsons() + Always Output Data ON
+✅ Workflow Automation – n8n 3.7.4 Day 15 + JavaScript functions + SAFE getJsons() + Always Output Data ON + Normalize Tool Error
 
 ✅ Vector Databases – Supabase pgvector 768d + Qdrant + HNSW indexing + finance_docs 7 chunks
 
@@ -450,7 +450,26 @@ flowchart LR
 ✅ MCP Servers – Day 14 read-only MCP access + Day 15 auth rejection and timeout proof
 
 ✅ AI Evaluation – Frozen 40-question eval: Day 14 Route 39/40 Passed 30/40, Day 15 clean rerun Route 38/40 Grounded 35/40 Faithfulness 31/40 Passed 31/40 Arabic 18/20
+
 ✅ Reliability Hardening – Day 15 tool-error normalization + failure tests + regression checks + honest limitation logging
+
+### 🚧 Next Projects – Day 16-23
+
+🚧 Day 16 – Python API Bridge: FastAPI intake + deterministic scoring service + Pydantic validation + pytest + Docker
+
+🚧 Day 17 – API Integration Contracts: n8n to FastAPI integration + Supabase audit log + contract tests + safe failure handling
+
+🚧 Day 18 – LangGraph Mini-Supervisor: Python supervisor routing Finance RAG, scoring, and human handoff with measured subset eval
+
+🚧 Day 19 – Security + CI: webhook auth, secrets scan, RLS audit, GitHub Actions pytest, least-privilege checklist
+
+🚧 Day 20 – End-to-End Demo + Case Study: EN/AR success case, failure case, architecture, measured results, limitations
+
+🚧 Day 21 – CV + Applications: AI Automation Engineer CV variants, LinkedIn positioning, applications tracker, recruiter outreach
+
+🚧 Day 22 – Interview Preparation: 2-minute system explanation, RAG, idempotency, eval, MCP, debugging broken workflow practice
+
+🚧 Day 23 – Submission Readiness: final regression, Championship requirements check, pitch package, application push
 
 ---
 
