@@ -20,6 +20,8 @@
 ![Idempotency](https://img.shields.io/badge/Idempotency-0%20Spam%20%7C%20Set%20Skipped-blue?logo=clockify&logoColor=white)
 ![FREE Stack](https://img.shields.io/badge/FREE%20Stack-No%20Proxycurl-00E676?logo=freecodecamp&logoColor=white)
 ![DailyOpsDigest](https://img.shields.io/badge/DailyOpsDigest-09%3A10%20Dubai-orange?logo=gmail&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 > Building production-grade AI Automation systems for the UAE market using n8n, Google Gemini, Supabase, RAG, and enterprise workflows.
 
@@ -76,7 +78,7 @@ The focus is on:
 | Day 13 | Dubai Deal Desk – Generic Approval Engine | n8n + Supabase PostgreSQL + Telegram + Generic Approval Queue + Idempotency | ✅ Complete |
 | Day 14 | Dubai Deal Desk – Multi-Agent Supervisor + Finance RAG EN/AR + MCP | n8n + Supabase pgvector + Gemini + HubSpot + MCP Read-Only + Eval 40Q Route 39/40 | ✅ Complete |
 | Day 15 | Dubai Deal Desk – Reliability Hardening + Clean Frozen Eval | n8n + Supabase + Gemini + HubSpot + MCP Auth/Timeout + Failure Tests + Clean Eval Route 38/40 Passed 31/40 | ✅ Complete |
-
+| Day 16 | Dubai Deal Desk: Python API Bridge + Deterministic Scoring | Python + FastAPI + Pydantic + pytest 27 passed + Docker + Branch B Hot 93 Warm 59 Cold 20 | ✅ Complete |
 ---
 
 # 🚀 Featured Projects
@@ -93,6 +95,7 @@ The focus is on:
 | Dubai Deal Desk – Generic Approval Engine (Day 13) | [Enterprise-Dubai-Deal-Desk-FREE-Generic-Approval](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Generic-Approval) | n8n + Supabase PostgreSQL + Telegram + Generic Approval Queue + Idempotency | ✅ Complete |
 | Dubai Deal Desk – Multi-Agent Supervisor + Finance RAG EN/AR + MCP (Day 14) | [Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor) | n8n + Supabase pgvector + Gemini + HubSpot + MCP Read-Only + Eval 40Q Route 39/40 Passed 30/40 | ✅ Complete |
 | Dubai Deal Desk – Reliability Hardening + Clean Frozen Eval (Day 15) | [v15-reliability release](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor) | n8n + Supabase + Gemini + HubSpot + MCP Auth/Timeout + Failure Tests + Clean Eval Route 38/40 Passed 31/40 Arabic 18/20 | ✅ Complete |
+| Dubai Deal Desk: Python API Bridge (Day 16) | [Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge) | Python + FastAPI + Pydantic + deterministic Branch B scoring + 27 pytest + Docker + n8n parity 5/8 | ✅ Complete |
 
 ---
 
@@ -417,6 +420,21 @@ flowchart LR
 
 🧪 Failure Tests: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor/blob/main/docs/day15-failure-tests.md
 
+## 🐍🏙 Day 16: Dubai Deal Desk Python API Bridge: Deterministic Scoring Service – NEW
+
+**Scoring moved out of workflow into testable Python contract:**
+
+- 🧱 **FastAPI intake** – `GET /health` + `POST /v1/leads/score`, Pydantic validation, language `en`/`ar`, invalid language returns HTTP 422.
+- 📊 **Branch B deterministic scoring** – Location 25, Budget 30, Bedrooms 20, Timeline 15, Source 10. Hot >= 70, Warm >= 40, Cold below 40.
+- 🌍 **Bilingual response** – EN/AR message with score breakdown. `needs_human=true` only when location is unknown.
+- 🧪 **Proof** – Hot 93, Warm 59, Cold 20, pytest 27 passed, Docker healthy on `127.0.0.1:8001`, n8n parity tier agreement 5/8 with disagreements explained.
+
+**Honest Day 16 limit:** API echoes `idempotency_key`, but does not prevent duplicates by itself. No LLM, no database, no CRM write on Day 16. Caller and database layer still own duplicate prevention, persistence, CRM dispatch, and follow-up.
+
+🔗 Day 16 Repository: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge
+
+🏷️ Day 16 Tag: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge/releases/tag/v16-python-api-bridge
+
 ---
 
 # 📈 Current Learning Roadmap
@@ -453,9 +471,11 @@ flowchart LR
 
 ✅ Reliability Hardening – Day 15 tool-error normalization + failure tests + regression checks + honest limitation logging
 
-### 🚧 Next Projects – Day 16-23
+✅ Python API Bridge – Day 16 FastAPI + Pydantic validation + deterministic Branch B scoring + 27 pytest + Docker proof + n8n parity delta 5/8
 
-🚧 Day 16 – Python API Bridge: FastAPI intake + deterministic scoring service + Pydantic validation + pytest + Docker
+✅ API Development – RAG API + IntakeAPI 1.81s + Observability + Postman-tested + Correlation IDs + ngrok + Day 16 FastAPI scoring API
+
+### 🚧 Next Projects – Day 17-23
 
 🚧 Day 17 – API Integration Contracts: n8n to FastAPI integration + Supabase audit log + contract tests + safe failure handling
 
