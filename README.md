@@ -78,7 +78,7 @@ The focus is on:
 | Day 13 | Dubai Deal Desk – Generic Approval Engine | n8n + Supabase PostgreSQL + Telegram + Generic Approval Queue + Idempotency | ✅ Complete |
 | Day 14 | Dubai Deal Desk – Multi-Agent Supervisor + Finance RAG EN/AR + MCP | n8n + Supabase pgvector + Gemini + HubSpot + MCP Read-Only + Eval 40Q Route 39/40 | ✅ Complete |
 | Day 15 | Dubai Deal Desk – Reliability Hardening + Clean Frozen Eval | n8n + Supabase + Gemini + HubSpot + MCP Auth/Timeout + Failure Tests + Clean Eval Route 38/40 Passed 31/40 | ✅ Complete |
-| Day 16 | Dubai Deal Desk: Python API Bridge + Deterministic Scoring | Python + FastAPI + Pydantic + pytest 27 passed + Docker + Branch B Hot 93 Warm 59 Cold 20 | ✅ Complete |
+| Day 16 | Dubai Deal Desk: Python API Bridge + Deterministic Scoring | Python + FastAPI + Pydantic + exact area matching EN/AR + pytest 35 passed + Docker + API 1.0.1 + Branch B Hot 93 Warm 59 Cold 20 | ✅ Complete |
 ---
 
 # 🚀 Featured Projects
@@ -95,8 +95,7 @@ The focus is on:
 | Dubai Deal Desk – Generic Approval Engine (Day 13) | [Enterprise-Dubai-Deal-Desk-FREE-Generic-Approval](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Generic-Approval) | n8n + Supabase PostgreSQL + Telegram + Generic Approval Queue + Idempotency | ✅ Complete |
 | Dubai Deal Desk – Multi-Agent Supervisor + Finance RAG EN/AR + MCP (Day 14) | [Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor) | n8n + Supabase pgvector + Gemini + HubSpot + MCP Read-Only + Eval 40Q Route 39/40 Passed 30/40 | ✅ Complete |
 | Dubai Deal Desk – Reliability Hardening + Clean Frozen Eval (Day 15) | [v15-reliability release](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Multi-Agent-Supervisor) | n8n + Supabase + Gemini + HubSpot + MCP Auth/Timeout + Failure Tests + Clean Eval Route 38/40 Passed 31/40 Arabic 18/20 | ✅ Complete |
-| Dubai Deal Desk: Python API Bridge (Day 16) | [Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge) | Python + FastAPI + Pydantic + deterministic Branch B scoring + 27 pytest + Docker + n8n parity 5/8 | ✅ Complete |
-
+| Dubai Deal Desk: Python API Bridge (Day 16) | [Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge) | Python + FastAPI + Pydantic + deterministic Branch B scoring + exact area matching EN/AR + 35 pytest + Docker + API 1.0.1 + n8n parity 5/8 | ✅ Complete |
 ---
 
 ## 📚 Day 3 — Enterprise RAG Document Ingestion
@@ -390,7 +389,7 @@ flowchart LR
 🔗 Repository:
 [https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-RE-Architecture-FREE-Ops-Digest](https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Supervisor-Lite)
 
-## 🧠🏙 Day 13-15 – Dubai Deal Desk Evolution – Generic Approval → Multi-Agent Supervisor → Reliability Hardening – NEW
+## 🧠🏙 Day 13-15 – Dubai Deal Desk Evolution – Generic Approval → Multi-Agent Supervisor → Reliability Hardening
 
 **From approval queue to bounded multi-agent system with measured failure behavior:**
 
@@ -422,18 +421,18 @@ flowchart LR
 
 ## 🐍🏙 Day 16: Dubai Deal Desk Python API Bridge: Deterministic Scoring Service – NEW
 
-**Scoring moved out of workflow into testable Python contract:**
+**Scoring rebuilt as structured Branch B contract, not extracted copy of old n8n stub:**
 
 - 🧱 **FastAPI intake** – `GET /health` + `POST /v1/leads/score`, Pydantic validation, language `en`/`ar`, invalid language returns HTTP 422.
 - 📊 **Branch B deterministic scoring** – Location 25, Budget 30, Bedrooms 20, Timeline 15, Source 10. Hot >= 70, Warm >= 40, Cold below 40.
-- 🌍 **Bilingual response** – EN/AR message with score breakdown. `needs_human=true` only when location is unknown.
-- 🧪 **Proof** – Hot 93, Warm 59, Cold 20, pytest 27 passed, Docker healthy on `127.0.0.1:8001`, n8n parity tier agreement 5/8 with disagreements explained.
+- 🌍 **Bilingual response + exact area matching** - EN/AR message with score breakdown. Location matching uses exact area name in English or Arabic. Negated, out-of-scope, and ambiguous locations set `needs_human=true` instead of matching prime Dubai aliases by substring.
+- 🧪 **Proof** - Hot 93, Warm 59, Cold 20, pytest 35 passed after location hardening, Docker healthy on `127.0.0.1:8001`, API version `1.0.1`, n8n parity tier agreement 5/8 with disagreements explained.
 
-**Honest Day 16 limit:** API echoes `idempotency_key`, but does not prevent duplicates by itself. No LLM, no database, no CRM write on Day 16. Caller and database layer still own duplicate prevention, persistence, CRM dispatch, and follow-up.
+**Honest Day 16 limit:** API echoes `idempotency_key`, but does not prevent duplicates by itself. No LLM, no database, no CRM write on Day 16. Caller and database layer still own duplicate prevention, persistence, CRM dispatch, and follow-up. Two scoring rules still coexist until Day 17, when n8n will call this API and retire its own stub rule.
 
 🔗 Day 16 Repository: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge
 
-🏷️ Day 16 Tag: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge/releases/tag/v16-python-api-bridge
+🏷️ Day 16.1 Tag: https://github.com/Toqeer-Ahmad-ops/Enterprise-Dubai-Deal-Desk-FREE-Python-API-Bridge/releases/tag/v16.1-location-hardening
 
 ---
 
@@ -471,13 +470,11 @@ flowchart LR
 
 ✅ Reliability Hardening – Day 15 tool-error normalization + failure tests + regression checks + honest limitation logging
 
-✅ Python API Bridge – Day 16 FastAPI + Pydantic validation + deterministic Branch B scoring + 27 pytest + Docker proof + n8n parity delta 5/8
-
-✅ API Development – RAG API + IntakeAPI 1.81s + Observability + Postman-tested + Correlation IDs + ngrok + Day 16 FastAPI scoring API
+✅ Python API Bridge - Day 16 FastAPI + Pydantic validation + deterministic Branch B scoring + exact area matching EN/AR + 35 pytest + Docker proof + API 1.0.1 + n8n parity delta 5/8
 
 ### 🚧 Next Projects – Day 17-23
 
-🚧 Day 17 – API Integration Contracts: n8n to FastAPI integration + Supabase audit log + contract tests + safe failure handling
+🚧 Day 17 - API Integration Contracts: n8n to FastAPI scoring + Supabase idempotency/audit + safe replay + retire n8n scoring stub
 
 🚧 Day 18 – LangGraph Mini-Supervisor: Python supervisor routing Finance RAG, scoring, and human handoff with measured subset eval
 
